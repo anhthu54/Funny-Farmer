@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 476b59e59a3c59647ab5a1350ba7a7ab, type: 3}
+  m_Name: AudioLibrary
+  m_EditorClassIdentifier: 
+  audioClipDatas:
+  - soundType: 0
+    audioClip: {fileID: 8300000, guid: a7b0acb89107cf34589e220cfb3fe71c, type: 3}
+    volume: 1
+  - soundType: 1
+    audioClip: {fileID: 8300000, guid: a9b8d3cb775db024db7dad063dec12ae, type: 3}
+    volume: 1
+  - soundType: 2
+    audioClip: {fileID: 8300000, guid: 3b986ec7aea2c3b49b1dbcc878620d0a, type: 3}
+    volume: 1
+  - soundType: 3
+    audioClip: {fileID: 8300000, guid: 8592e23ee572a664fa37bca1d1072922, type: 3}
+    volume: 1
+  - soundType: 4
+    audioClip: {fileID: 8300000, guid: a05cf0153f1a83c4b8e91c43b0d9685e, type: 3}
+    volume: 1
+  - soundType: 5
+    audioClip: {fileID: 8300000, guid: 37e3385b6bf0ae74581429b8d9bbdd2a, type: 3}
+    volume: 1
